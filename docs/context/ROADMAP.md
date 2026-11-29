@@ -1,3 +1,10 @@
+## Runtime verification — 2026-11-29
+
+The [November inventory](../inventory/RUNTIME_2026-11-29.md) records observed
+workload readiness. Confirm image versions, routes and client access, storage
+bindings, recovery evidence and manifest drift before recording operational
+acceptance. Verify external repo URL consumers before renaming the repository.
+
 ## CHOMS Project Manager — 2026-11-24
 
 Candidato inicial multiproyecto implementado y PostgreSQL dedicado operativo.

@@ -1,5 +1,7 @@
 # Operación de CHOMS Project Manager
 
+**[Runtime snapshot (29 November 2026)](../../../docs/inventory/RUNTIME_2026-11-29.md).** The application Deployment and dedicated database StatefulSet each reported 1/1 ready. The image digest below is a historical 0.1.0 reference. Confirm the running version and Gateway acceptance separately.
+
 La aplicación utiliza un Deployment con Flask/Gunicorn y migración inicial,
 un StatefulSet PostgreSQL 17 con un PVC RWO de 2 GiB, dos servicios
 ClusterIP y políticas de red con denegación por defecto. El rol de la

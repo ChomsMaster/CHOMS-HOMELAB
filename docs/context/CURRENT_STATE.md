@@ -1,3 +1,10 @@
+## Runtime snapshot — 2026-11-29
+
+See the [current runtime inventory](../inventory/RUNTIME_2026-11-29.md).
+Project Manager and its dedicated database are Ready. The website has two Ready
+replicas. CHOMS Memory has separate Ready MCP deployments for Codex and Hermes.
+The Project Manager candidate entry below records the earlier 24 November state.
+
 ## CHOMS Project Manager — candidato 0.1.0, 2026-11-24
 
 Monolito multiproyecto con interfaz web, REST, adaptador MCP stdio y PostgreSQL.

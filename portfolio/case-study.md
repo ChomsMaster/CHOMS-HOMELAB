@@ -1,63 +1,28 @@
-# CHOMS-HOMELAB Case Study
+# CHOMS Platforms case study
 
-## Background
+## From home server to Kubernetes platform
 
-CHOMS-HOMELAB started as a practical solution after recurring hosting costs became difficult to justify.
+I started with a home server for a personal automation project. As the number of
+services grew, I moved toward a multi-node K3s platform with shared ingress,
+authentication, storage, and observability. The platform now hosts my web
+projects alongside services I use to operate and monitor them.
 
-Instead of moving to another hosting provider, the decision was made to design and build a complete self-hosted infrastructure using a low-cost Mini PC.
+## Decisions and trade-offs
 
-The project gradually evolved into a long-term engineering platform used for learning, experimentation and production-inspired deployments.
+| Decision | Why it matters |
+| --- | --- |
+| Three nodes with one control plane | Workloads can run across nodes. Control-plane resilience remains a separate concern. |
+| Shared gateway and authentication | Traefik and Authelia give protected applications a common entry point while the public website remains accessible. |
+| Dedicated application and database workloads | CHOMS Project Manager makes the application and database lifecycle explicit. |
+| Git-based configuration and validation | Repository checks test the published configuration. Terraform adoption is documented as import-first, with runtime acceptance tracked separately. |
+| Public documentation with a defined scope | The public repository explains the architecture and operating decisions. Private extensions are maintained separately. |
 
----
+## What you can inspect
 
-## Objectives
-
-- Replace external hosting services.
-- Learn Linux system administration.
-- Build production-like infrastructure.
-- Improve backend and DevOps skills.
-- Create a professional engineering portfolio.
-
----
-
-## Technical Stack
-
-- Debian 13
-- Docker
-- Docker Compose
-- WireGuard
-- Pi-hole
-- PostgreSQL 17
-- Nginx
-- Git
-- GitHub
-
----
-
-## Current Status
-
-The infrastructure currently provides:
-
-- Secure VPN access
-- DNS filtering
-- Containerized services
-- PostgreSQL database
-- Operational scripts
-- Technical documentation
-- Architecture diagrams
-
-Future work includes:
-
-- FastAPI
-- Nextcloud
-- Monitoring
-- Mail Server
-- CHOMS Dashboard
-- CHOMS Master API
-- Future backend infrastructure integration
-
----
-
-## Lessons
-
-The project demonstrates that a production-inspired infrastructure can be built progressively using low-cost hardware while maintaining engineering standards such as documentation, version control and reproducibility.
+- [CHOMS Project Manager application](../apps/choms-project-manager/README.md)
+  and [deployment notes](../stacks/kubernetes/choms-project-manager/README.md).
+- [October architecture and inventory baseline](../docs/inventory/BASELINE_2026-10-23.md)
+  and the [November operational snapshot](../README.md#architecture).
+- [Local validation evidence](../docs/operations/LOCAL_VALIDATION.md),
+  [recovery procedure](../docs/operations/REBUILD_RUNBOOK.md), and
+  [roadmap](../ROADMAP.md).

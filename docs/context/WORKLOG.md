@@ -1830,3 +1830,18 @@ o acceso a la imagen, certificado TLS y regla Authelia.
 Secret de planificación inicial aprovisionado en el namespace dedicado.
 PVC y PostgreSQL conservan estado Ready. Job temporal de descarga expirado.
 Migración, inicialización y rutas pendientes del acceso a la imagen.
+
+## 2026-11-29 — Public portfolio snapshot
+
+- Updated the README and architecture diagram using the operator-provided
+  Kubernetes inventory. Recorded ready workloads for Project Manager, the
+  website and CHOMS Memory. The change is documentation only.
+
+- Expanded the portfolio presentation with official CHOMS Master artwork,
+  navigation and a case study reflecting the current platform.
+
+- Published an English runtime inventory from the November capture and
+  linked it from the portfolio and the relevant operational documentation.
+
+- Reconciled the public architecture, service catalog, node and storage
+  inventories, overview and roadmap with the November runtime evidence.

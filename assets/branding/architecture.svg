@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="34" viewBox="0 0 128 34">
+  <rect x="0.5" y="0.5" width="127" height="33" rx="6" fill="#164e63" stroke="#67e8f9"/>
+  <text x="64" y="22" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Architecture</text>
+</svg>
