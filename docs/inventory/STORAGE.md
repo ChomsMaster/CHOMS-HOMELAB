@@ -1,17 +1,11 @@
-# CHOMS Storage Inventory
+# Storage inventory
 
-## NAS
+The 29 November 2026 capture shows both the NFS subdirectory provisioner and
+K3s local-path provisioner. It also shows the Project Manager database
+StatefulSet Ready. Storage classes, PVC bindings, backing volumes and tested
+restores require their own evidence.
 
-    /srv/storage
-    /srv/media
-
-## Node-01
-
-- M.2 120 GB
-- SSD 960 GB
-- USB SSD 240 GB
-
-## Node-02
-
-- NVMe 1 TB
-- SATA 2.5 HDD 1 TB
+Use the [October baseline](BASELINE_2026-10-23.md) for historical storage
+evidence and the [rebuild procedure](../operations/REBUILD_RUNBOOK.md) for
+recovery workflow. See the [current inventory](RUNTIME_2026-11-29.md#verification-still-needed)
+for pending verification.

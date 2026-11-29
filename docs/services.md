@@ -1,30 +1,16 @@
-# CHOMS-HOMELAB Services
+# CHOMS Platforms services
 
-## Public
+This page identifies service roles. The [29 November runtime inventory](inventory/RUNTIME_2026-11-29.md)
+records which workloads were Ready in Kubernetes.
 
-| Service | Domain | Access |
-|---|---|---|
-| Website | www.chomsmaster.com | Public |
-| Nextcloud | cloud.chomsmaster.com | Public + Nextcloud login |
-| Jellyfin | jellyfin.chomsmaster.com | Public + Jellyfin login |
+| Service | Role | Evidence or guide |
+| --- | --- | --- |
+| CHOMS Master website | Public business website | [Website](https://chomsmaster.com/) |
+| CHOMS Project Manager | Project planning application with separate database workload | [Deployment guide](../stacks/kubernetes/choms-project-manager/README.md) |
+| CHOMS Memory | Internal memory and separate MCP integrations for Codex and Hermes | [Runbook](operations/CHOMS_MEMORY.md) |
+| Nextcloud | File storage and collaboration | [Runtime inventory](inventory/RUNTIME_2026-11-29.md) |
+| Traefik, cert-manager and Authelia | Gateway, certificate management and authentication | [Architecture](architecture.md) |
+| Prometheus, Grafana, Alloy, Loki and Uptime Kuma | Metrics, logs and availability monitoring | [Runtime inventory](inventory/RUNTIME_2026-11-29.md#shared-services) |
 
-## Private
-
-| Service | Domain | Access |
-|---|---|---|
-| Home Dashboard | home.chomsmaster.com | Authelia |
-| Grafana | grafana.chomsmaster.com | Authelia |
-| Uptime Kuma | kuma.chomsmaster.com | Authelia |
-| Traefik Dashboard | traefik.chomsmaster.com | Authelia |
-| Authelia | auth.chomsmaster.com | Public login endpoint |
-
-## Internal
-
-| Service | Access |
-|---|---|
-| PostgreSQL | localhost only |
-| MariaDB | Docker network only |
-| Prometheus raw port | Docker network only |
-| Loki raw port | Docker network only |
-| Node Exporter | Docker network only |
-| cAdvisor | Docker network only |
+Kubernetes readiness and external access are separate checks. Route attachments,
+TLS and client authentication need separate evidence for each endpoint.

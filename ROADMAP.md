@@ -1,7 +1,8 @@
 # CHOMS Platforms roadmap
 
-Local evidence updated 24 October 2026. Runtime facts remain the dated inventory;
-no fresh cluster, backup or deployment verification was performed in this work.
+The [29 November runtime inventory](docs/inventory/RUNTIME_2026-11-29.md)
+records observed Kubernetes readiness. The evidence below tracks implementation
+and operational acceptance separately.
 
 | Area | Implemented evidence | Still pending |
 |---|---|---|

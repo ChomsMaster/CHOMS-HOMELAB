@@ -1842,3 +1842,6 @@ Migración, inicialización y rutas pendientes del acceso a la imagen.
 
 - Published an English runtime inventory from the November capture and
   linked it from the portfolio and the relevant operational documentation.
+
+- Reconciled the public architecture, service catalog, node and storage
+  inventories, overview and roadmap with the November runtime evidence.

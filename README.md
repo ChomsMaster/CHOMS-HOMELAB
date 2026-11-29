@@ -79,7 +79,7 @@ CHOMS Memory now provides eight authenticated internal MCP tools to Codex/Hermes
 synthetic E2E and purge are verified. Real memories remain backup-policy gated.
 See the [memory runbook](docs/operations/CHOMS_MEMORY.md).
 
-**Start here:** [architecture and inventory](docs/inventory/BASELINE_2026-10-23.md) ·
+**Start here** · [platform architecture](docs/architecture.md) · [service catalog](docs/services.md) · [October baseline](docs/inventory/BASELINE_2026-10-23.md) ·
 [network rollout](docs/operations/NETWORK_POLICIES.md) ·
 [Terraform adoption](terraform/environments/homelab/IMPORT.md) ·
 [recovery kit](docs/operations/RECOVERY_KIT.md) ·
