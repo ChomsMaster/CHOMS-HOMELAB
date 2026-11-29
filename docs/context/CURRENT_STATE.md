@@ -1,10 +1,9 @@
 ## Runtime snapshot — 2026-11-29
 
-La captura de Kubernetes del 29 de noviembre muestra tres nodos Ready y
-22 namespaces activos. Project Manager y su base de datos dedicada están
-Ready. La web tiene dos réplicas Ready y CHOMS Memory tiene despliegues MCP
-separados para Codex y Hermes. La captura verifica disponibilidad en
-Kubernetes. TLS, Authelia y recuperación requieren evidencia específica.
+See the [current runtime inventory](../inventory/RUNTIME_2026-11-29.md).
+Project Manager and its dedicated database are Ready. The website has two Ready
+replicas. CHOMS Memory has separate Ready MCP deployments for Codex and Hermes.
+The Project Manager candidate entry below records the earlier 24 November state.
 
 ## CHOMS Project Manager — candidato 0.1.0, 2026-11-24
 

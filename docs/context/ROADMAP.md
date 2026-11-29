@@ -1,8 +1,9 @@
-## Portfolio documentation — 2026-11-29
+## Runtime verification — 2026-11-29
 
-Usar la captura del 29 de noviembre para el README y el diagrama público.
-Verificar las referencias externas antes de renombrar el repositorio.
-La aceptación de TLS, Authelia y recuperación se sigue por separado.
+The [November inventory](../inventory/RUNTIME_2026-11-29.md) records observed
+workload readiness. Confirm image versions, routes and client access, storage
+bindings, recovery evidence and manifest drift before recording operational
+acceptance. Verify external repo URL consumers before renaming the repository.
 
 ## CHOMS Project Manager — 2026-11-24
 

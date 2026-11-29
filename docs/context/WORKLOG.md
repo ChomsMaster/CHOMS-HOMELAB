@@ -1839,3 +1839,6 @@ Migración, inicialización y rutas pendientes del acceso a la imagen.
 
 - Expanded the portfolio presentation with official CHOMS Master artwork,
   navigation and a case study reflecting the current platform.
+
+- Published an English runtime inventory from the November capture and
+  linked it from the portfolio and the relevant operational documentation.

@@ -1,5 +1,7 @@
 # CHOMS Memory v1 — operación interna
 
+**[Runtime snapshot (29 November 2026)](../inventory/RUNTIME_2026-11-29.md).** The core, Cognee, PostgreSQL and dedicated Codex and Hermes MCP Deployments each reported 1/1 ready. The historical access and recovery notes below describe earlier evidence. Current agent connectivity and recovery acceptance require separate checks.
+
 Estado 27-10-2026: MCP independiente operativo y validado con fixtures desde Codex
 CLI y Hermes nativos, sin inferencias. Memorias reales y captura automática OFF.
 Codebase Memory conserva su función de índice de código y su allowlist anterior.

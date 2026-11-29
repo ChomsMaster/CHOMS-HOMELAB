@@ -48,7 +48,7 @@ flowchart TD
 | Observability | Prometheus and Grafana for metrics, Alloy and Loki for logs |
 | Recovery | Versioned recovery procedures and an encrypted private recovery kit design |
 
-**Operational snapshot (29 November 2026).** Three Ready nodes running K3s
+**[Operational snapshot (29 November 2026)](docs/inventory/RUNTIME_2026-11-29.md).** Three Ready nodes running K3s
 `v1.36.2+k3s1`, one control-plane node, 22 active namespaces, and two CronJobs.
 Project Manager and its database each showed one ready replica. The website
 showed two. The [October baseline](docs/inventory/BASELINE_2026-10-23.md) is
@@ -71,7 +71,7 @@ Ansible currently covers a node baseline, not complete provisioning.
 | 4. Job retention + cleanup | Implemented/runbook | Not deployed; nothing deleted |
 | 5. Documentation + public review | Root notes archived; roadmap reconciled | Owner review pending |
 
-**Runtime update — 25 October 2026:** OmniRoute dashboard behind Authelia;
+**Historical runtime evidence (25 October 2026).** OmniRoute dashboard behind Authelia;
 API available only through a private ClusterIP and a loopback SSH tunnel.
 Independent backup and restore verification remain pending.
 Cognee public-corpus retrieval and restart persistence are verified;
