@@ -2,27 +2,33 @@
 
 [![Repository Check](https://github.com/ChomsMaster/CHOMS-HOMELAB/actions/workflows/repository-check.yml/badge.svg)](https://github.com/ChomsMaster/CHOMS-HOMELAB/actions/workflows/repository-check.yml)
 
-A self-hosted platform engineering portfolio: operate real services, encode
-intent in Git, and make validation, ownership and recovery reviewable.
+A self-hosted platform engineering portfolio by Oscar Salcedo. CHOMS Platforms
+grew from a homelab built to host an automation project into a Kubernetes
+platform for operating my own applications and shared services.
+
+- **CHOMS Project Manager** runs in a dedicated namespace with a separate
+  database workload.
+- **CHOMS Master website** runs with two ready replicas.
+- **CHOMS Memory** runs with Cognee, PostgreSQL, and separate MCP deployments
+  for Codex and Hermes.
 
 ```mermaid
-flowchart LR
-  Clients --> Edge[MetalLB + Traefik Gateway]
-  Edge --> Auth[Authelia]
-  Edge --> Apps[Applications]
-  Apps --> DB[MariaDB / PostgreSQL / Redis]
-  Apps --> NAS[NFS storage]
-  DB --> NAS
-  Metrics[Prometheus + Grafana] --> Apps
-  Apps --> Logs[Alloy + Loki]
-  Recovery[Configuration recovery] -. encrypted .-> Kit[Private recovery kit]
+flowchart TD
+  WebClients[Web clients] --> Gateway[MetalLB and Traefik Gateway]
+  Gateway --> Site[CHOMS Master website]
+  Gateway --> Auth[Authelia]
+  Auth --> Manager[CHOMS Project Manager]
+  Manager --> Database[Project database]
+  Agents[Codex and Hermes] --> MCP[Separate MCP deployments]
+  MCP --> Memory[CHOMS Memory]
+  Memory --> Backend[Cognee and PostgreSQL]
 ```
 
-**Evidence baseline — 23 October 2026:** three Debian 13 nodes, K3s
-`v1.36.2+k3s1`, 18 namespaces, 41 workload controllers, two CronJobs and six
-Helm releases. One control-plane; this is not an HA or fully GitOps platform.
-These are dated full-platform inventory facts, not a live health claim.
-The public checkout is a smaller scope; local private extensions are kept separately.
+**Operational snapshot (29 November 2026).** Three Ready nodes running K3s
+`v1.36.2+k3s1`, one control-plane node, 22 active namespaces and two CronJobs.
+These figures describe the observed cluster. The
+[public scope](docs/operations/PUBLIC_SCOPE.md) covers a subset of its configuration.
+See the [October baseline](docs/inventory/BASELINE_2026-10-23.md) for historical context.
 
 **Skills demonstrated:** Linux/Kubernetes operations, Gateway API/TLS/identity,
 metrics and logs, NFS persistence, reproducible Helm configuration, local CI

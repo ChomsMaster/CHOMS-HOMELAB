@@ -1,3 +1,9 @@
+## Portfolio documentation — 2026-11-29
+
+Usar la captura del 29 de noviembre para el README y el diagrama público.
+Verificar las referencias externas antes de renombrar el repositorio.
+La aceptación de TLS, Authelia y recuperación se sigue por separado.
+
 ## CHOMS Project Manager — 2026-11-24
 
 Candidato inicial multiproyecto implementado y PostgreSQL dedicado operativo.

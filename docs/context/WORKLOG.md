@@ -1830,3 +1830,9 @@ o acceso a la imagen, certificado TLS y regla Authelia.
 Secret de planificación inicial aprovisionado en el namespace dedicado.
 PVC y PostgreSQL conservan estado Ready. Job temporal de descarga expirado.
 Migración, inicialización y rutas pendientes del acceso a la imagen.
+
+## 2026-11-29 — Public portfolio snapshot
+
+- Updated the README and architecture diagram using the operator-provided
+  Kubernetes inventory. Recorded ready workloads for Project Manager, the
+  website and CHOMS Memory. The change is documentation only.
