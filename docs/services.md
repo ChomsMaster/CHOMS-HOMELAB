@@ -12,5 +12,6 @@ records which workloads were Ready in Kubernetes.
 | Traefik, cert-manager and Authelia | Gateway, certificate management and authentication | [Architecture](architecture.md) |
 | Prometheus, Grafana, Alloy, Loki and Uptime Kuma | Metrics, logs and availability monitoring | [Runtime inventory](inventory/RUNTIME_2026-11-29.md#shared-services) |
 
-Kubernetes readiness and external access are separate checks. Route attachments,
-TLS and client authentication need separate evidence for each endpoint.
+The [Gateway and certificate snapshot](inventory/RUNTIME_2026-11-29.md#gateway-and-certificates)
+records the configured routes, a programmed Traefik Gateway and two Ready
+certificates. Route attachment and external client authentication are separate checks.
