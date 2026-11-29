@@ -1836,3 +1836,6 @@ Migración, inicialización y rutas pendientes del acceso a la imagen.
 - Updated the README and architecture diagram using the operator-provided
   Kubernetes inventory. Recorded ready workloads for Project Manager, the
   website and CHOMS Memory. The change is documentation only.
+
+- Expanded the portfolio presentation with official CHOMS Master artwork,
+  navigation and a case study reflecting the current platform.
